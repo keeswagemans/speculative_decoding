@@ -1,0 +1,21 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Model checkpoints and weights
+**/checkpoint-*/
+*.safetensors
+*.pt
+*.bin
+*.pth
+
+# OS metadata
+.DS_Store
